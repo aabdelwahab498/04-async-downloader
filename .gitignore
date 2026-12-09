@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+downloads/
+bench/
+pages.csv
+.venv/

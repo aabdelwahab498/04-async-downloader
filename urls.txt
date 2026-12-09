@@ -1,0 +1,6 @@
+# لينك في كل سطر. أي سطر بيبدأ بـ # بيتجاهل.
+https://example.com/
+https://httpbin.org/html
+https://www.python.org/
+https://httpbin.org/json
+https://httpbin.org/robots.txt
